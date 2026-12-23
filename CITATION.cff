@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "All files are released under CC0 1.0 (no attribution required)."
+type: dataset
+title: "Free Printable Caffeine Reference Charts: Coffee vs Tea, Safe Daily Limits & Bedtime Half-Life Cutoffs (CC0 PDF, PNG, SVG, CSV)"
+authors:
+  - name: "Prefectures Tea"
+    website: "https://www.prefecturestea.com"
+date-released: "2026-12-23"
+version: "1.0.0"
+license: CC0-1.0
+url: "https://www.prefecturestea.com/printable-caffeine-charts"
+repository-code: "https://github.com/carrabre/caffeine-reference-charts-cc0"
+keywords:
+  - caffeine
+  - caffeine-chart
+  - coffee-vs-tea
+  - half-life
+  - sleep
+  - printable-pdf
+  - svg
+  - csv
+  - cc0

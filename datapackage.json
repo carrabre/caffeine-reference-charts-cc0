@@ -1,0 +1,21 @@
+{
+  "name": "caffeine-reference-charts-cc0",
+  "title": "Free Printable Caffeine Reference Charts & Dataset (CC0)",
+  "description": "CC0 1.0 printable US Letter caffeine posters (PDF, PNG, SVG) and 20-drink CSV dataset sourced from USDA, MEXT, MAFF, FDA, EFSA, ACOG, Health Canada, and AAP.",
+  "version": "1.0.0",
+  "homepage": "https://www.prefecturestea.com/printable-caffeine-charts",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "caffeine-charts-reference-data",
+      "path": "data/caffeine-charts-reference-data.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}
