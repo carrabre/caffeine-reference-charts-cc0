@@ -6,6 +6,9 @@ Three print-ready **CC0 1.0 Public Domain** US Letter posters (**PDF, PNG, and S
 - **Interactive Caffeine Half-Life Calculator:** https://www.prefecturestea.com/caffeine-half-life-calculator
 - **Pregnancy & Kids Caffeine Safety Calculator:** https://www.prefecturestea.com/tea-caffeine-safety-calculator
 - **100-Drink Caffeine & Half-Life Directory:** https://www.prefecturestea.com/caffeine
+- **2027 Ramadan Caffeine Taper Planner:** https://www.prefecturestea.com/ramadan-caffeine-plan-2027
+- **2027 England Under-16 Energy Drink Ban Guide:** https://www.prefecturestea.com/energy-drink-ban-england-2027
+- **Agents & Hosted MCP Directory:** https://www.prefecturestea.com/agents
 
 ## Included Files
 
